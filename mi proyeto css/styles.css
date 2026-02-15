@@ -1,0 +1,107 @@
+/*  Selector Universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  Selector de etiqueta */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+}
+
+/*  Selector por ID */
+#encabezado {
+    background-color: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/*  Selector por clase */
+.descripcion {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/*  Selector descendente */
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/*  Selector hijo directo */
+.menu > ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    background-color: #203a43;
+    padding: 15px;
+}
+
+/*  Efecto hover (mejora visual) */
+.menu ul li a:hover {
+    color: #99f2c8;
+}
+
+/*  Selector combinado */
+p.destacado {
+    color: #0f2027;
+    font-weight: bold;
+    background-color: #dff9fb;
+    padding: 10px;
+    border-left: 5px solid #22a6b3;
+    margin: 10px 0;
+}
+
+/*  Contenedor principal */
+.contenedor {
+    width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+/*  Caja */
+.caja {
+    border: 2px solid #22a6b3;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #f1f2f6;
+    border-radius: 8px;
+}
+
+/*  Selector adyacente */
+h3 + p {
+    color: #e74c3c;
+    font-style: italic;
+}
+
+/*  Selector general de hermanos */
+h3 ~ p {
+    margin-top: 10px;
+}
+
+/*  Selector por atributo */
+p[atributo-ejemplo] {
+    border: 2px dashed #27ae60;
+    padding: 15px;
+    background-color: #eafaf1;
+    margin: 15px 0;
+}
+
+/*  Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f2027;
+    color: white;
+    margin-top: 40px;
+}
+
+
